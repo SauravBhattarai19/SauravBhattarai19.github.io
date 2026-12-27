@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # City, lon, lat, label shown on hover, number of talks there (presenting or co-authored)
 CITIES = [
     ("Anchorage, AK", -149.90, 61.22, "ASCE-EWRI Congress 2025", 2),
-    ("San Francisco, CA", -122.42, 37.77, "AGU Fall Meeting 2023", 1),
+    ("San Francisco, CA", -122.42, 37.77, "AGU Fall Meeting 2023 and 2026", 3),
     ("Honolulu, HI", -157.86, 21.31, "AGU Chapman Conference 2024", 2),
     ("Houston, TX", -95.37, 29.76, "AMS Annual Meeting 2026", 1),
     ("Columbia, MO", -92.33, 38.95, "CUAHSI Water Science Exchange 2026", 1),
